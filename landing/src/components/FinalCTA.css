@@ -1,0 +1,225 @@
+.cta-banner {
+  border-radius: var(--radius-mockup);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-navy) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: clamp(28px, 4vw, 48px);
+  box-shadow: var(--shadow-dashboard);
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.cta-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent-on-navy-border);
+  background-color: var(--accent-on-navy-soft);
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-on-navy);
+  margin-bottom: 16px;
+}
+
+.cta-title {
+  color: #ffffff;
+}
+
+.cta-lead {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+.cta-list {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.cta-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: #f1f5f9;
+}
+
+.cta-list__icon {
+  color: var(--accent-on-navy);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.cta-links {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cta-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.cta-link-btn--outline {
+  border: 1px solid var(--border-navy);
+  color: #f8fafc;
+}
+
+.cta-link-btn--outline:hover {
+  border-color: var(--accent-on-navy);
+  background-color: var(--accent-on-navy-soft);
+}
+
+.cta-link-btn--ghost {
+  color: #cbd5e1;
+}
+
+.cta-link-btn--ghost:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.cta-form-card {
+  padding: 28px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card);
+  box-shadow: var(--shadow-card);
+}
+
+.cta-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cta-form__head h3 {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.cta-form__head p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-field label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.form-field input[aria-invalid='true'] {
+  border-color: var(--semantic-error);
+}
+
+.form-error {
+  font-size: 0.78rem;
+  color: var(--semantic-error);
+}
+
+.cta-form__submit {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.cta-form__guarantee {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.cta-success {
+  padding: 20px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cta-success__icon {
+  color: var(--semantic-ok);
+}
+
+.cta-success p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .cta-banner {
+    padding: 28px;
+  }
+
+  .cta-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  .cta-banner {
+    padding: 20px 16px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-form-card {
+    padding: 18px;
+  }
+}

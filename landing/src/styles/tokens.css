@@ -1,0 +1,269 @@
+/* ==========================================================================
+   HMIS Enterprise Design Tokens
+   Sovereign Deep Navy-Blue Healthcare Theme (Default)
+   Rich clinical dark navy with vibrant blue & teal accents, 8px scale.
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  /* ------------------------------------------------------------------------
+     Typography: Inter for UI, JetBrains Mono strictly for technical tokens
+     ------------------------------------------------------------------------ */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale */
+  --text-h1: clamp(40px, 4.6vw, 68px);
+  --text-h2: clamp(30px, 3vw, 44px);
+  --text-h3: 20px;
+  --text-body: 18px;
+  --text-body-sm: 15px;
+  --text-nav: 15px;
+  --text-label: 13px;
+  --text-xs: 12px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.15;
+  --leading-heading: 1.25;
+  --leading-body: 1.6;
+
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.06em;
+
+  /* ------------------------------------------------------------------------
+     Colour Palette: Sovereign Deep Navy & Electric Healthcare Blue / Teal
+     ------------------------------------------------------------------------ */
+  /* Primary Brand Blue */
+  --color-primary: #0A7BC4;
+  --color-primary-hover: #1E9BE8;
+  --color-primary-gradient: linear-gradient(180deg, #0A7BC4 0%, #076AA8 100%);
+  --color-primary-text: #38BDF8;
+  --color-primary-ink: #ffffff;
+
+  /* Healthcare Teal Accent */
+  --color-teal: #14B8A6;
+  --color-teal-deep: #0F766E;
+  --color-teal-soft: rgba(20, 184, 166, 0.16);
+  --color-teal-border: rgba(20, 184, 166, 0.32);
+
+  /* Indigo Accent for third card */
+  --color-indigo: #818CF8;
+  --color-indigo-soft: rgba(129, 140, 248, 0.16);
+  --color-indigo-border: rgba(129, 140, 248, 0.32);
+
+  /* Navy & Deep Blue Tokens */
+  --color-navy: #FFFFFF; /* High-contrast white for headings in blue theme */
+  --color-navy-deep: #05182B;
+  --color-navy-dark: #020B14;
+  --color-navy-gradient: linear-gradient(135deg, #030F1C 0%, #08223A 100%);
+
+  /* Deep Blue Surfaces */
+  --surface-white: #081C30;
+  --surface-sky: rgba(10, 123, 196, 0.16);
+  --surface-mint: rgba(20, 184, 166, 0.16);
+  --surface-ice: #05182B;
+  --surface-card: #081C30;
+  --surface-elevated: #0B2540;
+
+  /* Semantic Aliases */
+  --color-border: rgba(56, 189, 248, 0.16);
+  --color-sky: rgba(10, 123, 196, 0.16);
+  --color-mint: rgba(20, 184, 166, 0.16);
+  --color-ice: #05182B;
+  --color-card: #081C30;
+  --color-surface: #030F1C;
+  --color-muted: #94A3B8;
+  --color-danger: #F87171;
+  --radius-mockup: 24px;
+
+  /* Component Compatibility Tokens for Sovereign Blue Theme */
+  --bg-surface: #081C30;
+  --bg-elevated: #0B2540;
+  --bg-subtle: #05182B;
+  --border-hairline: rgba(56, 189, 248, 0.14);
+  --accent: #0A7BC4;
+  --accent-hover: #1E9BE8;
+  --accent-soft: rgba(10, 123, 196, 0.18);
+  --accent-text: #38BDF8;
+  --accent-ink: #ffffff;
+  --accent-on-navy: #38BDF8;
+  --accent-on-navy-soft: rgba(56, 189, 248, 0.14);
+  --accent-on-navy-border: rgba(56, 189, 248, 0.3);
+  --semantic-ok: #34D399;
+  --semantic-ok-soft: rgba(52, 211, 153, 0.16);
+  --font-heading: var(--font-sans);
+  --font-display: var(--font-sans);
+
+  /* Background Tokens */
+  --bg-canvas: #030F1C;
+  --bg-hero: radial-gradient(ellipse 90% 60% at 50% -10%, #0a2e4f 0%, #030F1C 75%);
+  --bg-nav: rgba(3, 15, 28, 0.92);
+  --bg-nav-scrolled: rgba(3, 15, 28, 0.98);
+
+  /* Borders & Blueprint Grids */
+  --border-subtle: rgba(56, 189, 248, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.32);
+  --border-nav: rgba(56, 189, 248, 0.16);
+  --grid-line: rgba(56, 189, 248, 0.08);
+  --grid-size: 36px;
+
+  /* Text Colours */
+  --text-primary: #FFFFFF;
+  --text-secondary: #94A3B8;
+  --text-muted: #94A3B8;
+  --text-on-dark: #FFFFFF;
+  --text-on-dark-muted: #94A3B8;
+
+  /* Status Tokens */
+  --status-success: #34D399;
+  --status-success-soft: rgba(52, 211, 153, 0.16);
+  --status-warning: #FBBF24;
+  --status-warning-soft: rgba(251, 191, 36, 0.16);
+  --status-danger: #F87171;
+  --status-danger-soft: rgba(248, 113, 113, 0.16);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-card: 16px;
+  --radius-media: 24px;
+  --radius-pill: 9999px;
+
+  /* Unified Blue-Glow Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px -1px rgba(0, 0, 0, 0.4), 0 0 1px rgba(56, 189, 248, 0.2);
+  --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(56, 189, 248, 0.16);
+  --shadow-hover: 0 12px 32px -4px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(56, 189, 248, 0.35), 0 4px 20px rgba(10, 123, 196, 0.25);
+  --shadow-dashboard: 0 24px 60px -12px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(56, 189, 248, 0.2), 0 8px 32px rgba(10, 123, 196, 0.25);
+
+  /* 8px Spacing Scale */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-7: 56px;
+  --space-8: 64px;
+  --space-9: 72px;
+  --space-10: 80px;
+  --space-11: 88px;
+  --space-12: 96px;
+
+  --container-max: 1440px;
+  --container-padding: clamp(20px, 4vw, 64px);
+
+  --section-pad-y: 96px;
+  --nav-height: 72px;
+
+  color-scheme: dark;
+}
+
+/* --------------------------------------------------------------------------
+   Light Mode (Alternate option when user toggles)
+   -------------------------------------------------------------------------- */
+[data-theme='light'] {
+  --color-primary: #0A7BC4;
+  --color-primary-hover: #096FA9;
+  --color-primary-gradient: linear-gradient(180deg, #0A7BC4 0%, #096FA9 100%);
+  --color-primary-text: #0A7BC4;
+  --color-primary-ink: #ffffff;
+
+  --color-teal: #14B8A6;
+  --color-teal-deep: #0F766E;
+  --color-teal-soft: rgba(20, 184, 166, 0.12);
+  --color-teal-border: rgba(20, 184, 166, 0.28);
+
+  --color-indigo: #6366F1;
+  --color-indigo-soft: rgba(99, 102, 241, 0.12);
+  --color-indigo-border: rgba(99, 102, 241, 0.28);
+
+  --color-navy: #0B2540;
+  --color-navy-deep: #0C4A6E;
+  --color-navy-dark: #071727;
+  --color-navy-gradient: linear-gradient(135deg, #0B2540 0%, #0C4A6E 100%);
+
+  --surface-white: #ffffff;
+  --surface-sky: #EAF6FB;
+  --surface-mint: #ECFAF6;
+  --surface-ice: #F4FAFD;
+  --surface-card: #ffffff;
+  --surface-elevated: #ffffff;
+
+  --color-border: #D9E8F1;
+  --color-sky: #EAF6FB;
+  --color-mint: #ECFAF6;
+  --color-ice: #F4FAFD;
+  --color-card: #ffffff;
+  --color-surface: #ffffff;
+  --color-muted: #51657A;
+  --color-danger: #DC2626;
+
+  --bg-canvas: #ffffff;
+  --bg-hero: linear-gradient(135deg, #EAF6FB 0%, #ECFAF6 45%, #ffffff 100%);
+  --bg-nav: rgba(255, 255, 255, 0.92);
+  --bg-nav-scrolled: rgba(255, 255, 255, 0.98);
+
+  --bg-surface: #ffffff;
+  --bg-elevated: #F8FAFC;
+  --bg-subtle: #F1F5F9;
+  --border-hairline: #D9E8F1;
+  --accent: #0A7BC4;
+  --accent-hover: #096FA9;
+  --accent-soft: rgba(10, 123, 196, 0.1);
+  --accent-text: #0A7BC4;
+  --accent-ink: #ffffff;
+  --accent-on-navy: #0A7BC4;
+  --accent-on-navy-soft: rgba(10, 123, 196, 0.1);
+  --accent-on-navy-border: rgba(10, 123, 196, 0.25);
+  --semantic-ok: #16A34A;
+  --semantic-ok-soft: #ECFAF0;
+
+  --border-subtle: #D9E8F1;
+  --border-strong: #BBD6E7;
+  --border-nav: #D9E8F1;
+  --grid-line: rgba(10, 123, 196, 0.05);
+
+  --text-primary: #0B2540;
+  --text-secondary: #51657A;
+  --text-muted: #51657A;
+
+  --status-success: #16A34A;
+  --status-success-soft: #ECFAF0;
+  --status-warning: #F59E0B;
+  --status-warning-soft: #FFFBEB;
+  --status-danger: #DC2626;
+  --status-danger-soft: #FEF2F2;
+
+  --shadow-card: 0 4px 20px -2px rgba(10, 123, 196, 0.07), 0 2px 6px -1px rgba(11, 37, 64, 0.04);
+  --shadow-hover: 0 12px 32px -4px rgba(10, 123, 196, 0.14), 0 4px 12px -2px rgba(11, 37, 64, 0.06);
+  --shadow-dashboard: 0 16px 44px -8px rgba(10, 123, 196, 0.14), 0 4px 16px -2px rgba(11, 37, 64, 0.06);
+
+  color-scheme: light;
+}
+
+@media (max-width: 960px) {
+  :root,
+  [data-theme='dark'],
+  [data-theme='light'] {
+    --section-pad-y: 64px;
+    --nav-height: 68px;
+  }
+}
+
+@media (max-width: 560px) {
+  :root,
+  [data-theme='dark'],
+  [data-theme='light'] {
+    --section-pad-y: 48px;
+    --nav-height: 64px;
+  }
+}

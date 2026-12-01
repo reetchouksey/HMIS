@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HMIS — Hospital Management Information System for Indian Hospitals</title>
+  <meta name="description"
+    content="The unified operating system for modern healthcare. OPD, IPD, ED, OT, ICU, pharmacy, labs, billing, and ABDM-ready patient records in one persistent console." />
+  <meta property="og:title" content="HMIS — Hospital Management Information System" />
+  <meta property="og:description"
+    content="One platform for every clinical, operational, and financial workflow wired end-to-end, plus HMIS My Health for patients." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HMIS — Hospital Management Information System" />
+  <meta name="twitter:description"
+    content="Whole-hospital clinical OS with 54 role profiles, ABDM-ready workflows, DPDP-aligned consent, and a patient portal." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hmis-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "HMIS (Hospital Management Information System)",
+            "url": "https://hmis.example.in",
+            "areaServed": "IN"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "HMIS Console & HMIS My Health",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "Web",
+            "description": "Unified hospital management and patient portal built for Indian healthcare workflows."
+          }
+        ]
+      }
+    </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

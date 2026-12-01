@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Pillars (Platform Architecture) Component CSS
+   3-Column Equal-Height Card Grid with 3px Accent Lines
+   ========================================================================== */
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.expertise-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 12px;
+  padding: 28px 24px;
+  border-radius: var(--radius-card);
+  /* 16px */
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* 3px Top Accent Lines */
+.expertise-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  transition: filter 0.2s ease;
+}
+
+.expertise-card:nth-child(1)::before {
+  background-color: var(--color-primary);
+}
+
+.expertise-card:nth-child(2)::before {
+  background-color: var(--color-teal);
+}
+
+.expertise-card:nth-child(3)::before {
+  background-color: var(--color-indigo);
+}
+
+.expertise-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--border-strong);
+}
+
+.expertise-card:hover::before {
+  filter: brightness(1.2);
+}
+
+.expertise-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.expertise-card:nth-child(1) .expertise-card__icon {
+  background-color: var(--color-sky);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+}
+
+.expertise-card:nth-child(2) .expertise-card__icon {
+  background-color: var(--color-mint);
+  color: var(--color-teal);
+  border: 1px solid var(--color-border);
+}
+
+.expertise-card:nth-child(3) .expertise-card__icon {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--color-indigo);
+  border: 1px solid var(--color-border);
+}
+
+[data-theme='dark'] .expertise-card:nth-child(1) .expertise-card__icon {
+  background-color: rgba(10, 123, 196, 0.16);
+  border-color: rgba(10, 123, 196, 0.3);
+}
+
+[data-theme='dark'] .expertise-card:nth-child(2) .expertise-card__icon {
+  background-color: rgba(20, 184, 166, 0.16);
+  border-color: rgba(20, 184, 166, 0.3);
+}
+
+[data-theme='dark'] .expertise-card:nth-child(3) .expertise-card__icon {
+  background-color: rgba(99, 102, 241, 0.16);
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.expertise-card__tag {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-primary);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.expertise-card:nth-child(2) .expertise-card__tag {
+  color: var(--color-teal);
+}
+
+.expertise-card:nth-child(3) .expertise-card__tag {
+  color: var(--color-indigo);
+}
+
+.expertise-card h3 {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-navy);
+  margin: 0;
+}
+
+.expertise-card p {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--color-muted);
+  margin: 0;
+}
+
+.expertise-snippet {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expertise-snippet__row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-ice);
+  border: 1px solid var(--color-border);
+  font-size: 0.75rem;
+  color: var(--text-primary);
+}
+
+[data-theme='dark'] .expertise-snippet__row {
+  background-color: var(--color-surface);
+}
+
+.expertise-snippet__badge {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.expertise-snippet__time {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.expertise-audit {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.75rem;
+}
+
+.expertise-audit span {
+  font-weight: 600;
+  color: var(--color-teal);
+}
+
+.expertise-audit code {
+  font-family: var(--font-mono);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-mint);
+  border: 1px solid var(--color-border);
+  color: var(--text-primary);
+  display: block;
+}
+
+[data-theme='dark'] .expertise-audit code {
+  background-color: rgba(20, 184, 166, 0.12);
+}
+
+@media (max-width: 1024px) {
+  .expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+}
